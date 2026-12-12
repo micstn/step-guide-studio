@@ -63,6 +63,21 @@
       ]
     }
   </script>
+  <script>
+    (function () {
+      if (location.hostname !== 'stepguide.studio') return;
+      var id = 'G-3RF63D3FKE';
+      window.dataLayer = window.dataLayer || [];
+      function gtag() { dataLayer.push(arguments); }
+      window.gtag = gtag;
+      var s = document.createElement('script');
+      s.async = true;
+      s.src = 'https://www.googletagmanager.com/gtag/js?id=' + id;
+      document.head.appendChild(s);
+      gtag('js', new Date());
+      gtag('config', id);
+    })();
+  </script>
 </head>
 <body>
   <a class="lp-skip-link" href="#main-content">Skip to content</a>
@@ -321,8 +336,8 @@
           <div class="lp-privacy-copy">
             <h3>Your files never leave your device</h3>
             <p>
-              No account registration, no cloud document storage, and no analytics trackers. Exported HTML guides
-              enforce zero outbound network calls even when opened on restricted corporate networks.
+              No account registration and no cloud document storage. The offline studio workspace and exported HTML
+              guides make zero outbound analytics calls even on restricted corporate networks.
             </p>
           </div>
           <a class="lp-btn lp-btn-secondary" href="./privacy.html">Read Privacy Policy</a>
@@ -453,7 +468,8 @@ npx -y step-guide-studio mcp --root .</code></pre>
             <div class="lp-faq-answer">
               <p>
                 No. All editing, screen capture, redaction, and export processing happens directly on your device.
-                Step Guide Studio has no cloud document server, no user accounts, and no analytics scripts.
+                The Step Guide Studio app and exported guides have no cloud document server, no user accounts, and
+                no analytics scripts (basic website visit metrics apply only to our public overview pages).
               </p>
             </div>
           </details>

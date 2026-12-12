@@ -7,7 +7,7 @@
   <meta name="theme-color" content="#0f172a">
   <meta
     name="description"
-    content="Step Guide Studio Privacy Policy: local-first architecture, zero telemetry, zero screenshot uploads, permanent pixel-baked redaction, and optional Pro license validation."
+    content="Step Guide Studio Privacy Policy: local-first offline app, zero screenshot uploads, zero app telemetry, permanent pixel-baked redaction, and basic website analytics on public overview pages."
   >
   <link rel="canonical" href="https://stepguide.studio/privacy.html">
   <title>Privacy Policy | Step Guide Studio</title>
@@ -123,6 +123,21 @@
       text-align: center;
     }
   </style>
+  <script>
+    (function () {
+      if (location.hostname !== 'stepguide.studio') return;
+      var id = 'G-3RF63D3FKE';
+      window.dataLayer = window.dataLayer || [];
+      function gtag() { dataLayer.push(arguments); }
+      window.gtag = gtag;
+      var s = document.createElement('script');
+      s.async = true;
+      s.src = 'https://www.googletagmanager.com/gtag/js?id=' + id;
+      document.head.appendChild(s);
+      gtag('js', new Date());
+      gtag('config', id);
+    })();
+  </script>
 </head>
 <body>
   <div class="page">
@@ -138,12 +153,13 @@
 
     <main>
       <h1>Privacy Policy</h1>
-      <p class="updated">Effective Date: December 10, 2026 &middot; Applies to <code>stepguide.studio</code>, the Step Guide Studio CLI, MCP server, and VS Code extension.</p>
+      <p class="updated">Effective Date: December 12, 2026 &middot; Applies to <code>stepguide.studio</code>, the Step Guide Studio CLI, MCP server, and VS Code extension.</p>
 
       <p>
-        Step Guide Studio is designed from the ground up as a <strong>local-first, zero-telemetry</strong> documentation
-        tool. Your screenshots, Standard Operating Procedures (SOPs), walkthroughs, and annotations never leave your
-        device unless you explicitly choose to share an exported file.
+        The Step Guide Studio app (workspace, CLI, MCP server, and VS Code extension) is designed from the ground up as
+        a <strong>local-first, zero-telemetry</strong> documentation tool. Your screenshots, Standard Operating
+        Procedures (SOPs), walkthroughs, and annotations never leave your device unless you explicitly choose to share
+        an exported file.
       </p>
 
       <h2>1. Zero Screenshot Uploads &amp; Client-Side Processing</h2>
@@ -160,12 +176,11 @@
         retained behind CSS overlays in exported HTML, Markdown, Word, PowerPoint, or Video outputs.
       </p>
 
-      <h2>3. Zero Analytics, Tracking, or Advertising</h2>
-      <p>
-        <code>stepguide.studio</code> does not include third-party analytics scripts, advertising pixels, session
-        recorders, or behavioral telemetry. Static application assets are hosted as a Progressive Web App (PWA) so the
-        editor continues working offline after initial load.
-      </p>
+      <h2>3. App Telemetry vs. Public Website Analytics</h2>
+      <ul>
+        <li><strong>Offline Studio App, Exports, CLI, MCP &amp; VS Code Extension (Zero Telemetry):</strong> The interactive workspace at <code>/app/</code>, exported single-file HTML walkthroughs, CLI, MCP server, and VS Code extension include zero analytics scripts, zero session recorders, and zero behavioral telemetry. Static app assets are cached as a Progressive Web App (PWA) so the editor works offline after initial load.</li>
+        <li><strong>Public Website Pages (Google Analytics):</strong> Our public informational pages (such as the homepage and this privacy policy) use Google Analytics 4 solely to measure aggregate website traffic (page views, referrers, and outbound link clicks). We do not enable Google Signals or advertising pixels, and Google Analytics never has access to your guides, screenshots, or workspace activity.</li>
+      </ul>
 
       <h2>4. Local Browser Storage</h2>
       <p>
